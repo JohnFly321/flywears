@@ -40,6 +40,7 @@ export default function Navbar() {
             <Link href="/shop" className="text-gray-700 hover:text-blue-600 transition-colors font-medium">Shop</Link>
             <Link href="/collections" className="text-gray-700 hover:text-blue-600 transition-colors font-medium">Collections</Link>
             <Link href="/sellers" className="text-gray-700 hover:text-blue-600 transition-colors font-medium">Sellers</Link>
+            <Link href="/about" className="text-gray-700 hover:text-blue-600 transition-colors font-medium">About</Link>
           </div>
 
           {/* Right Side Icons - Desktop */}
@@ -172,6 +173,9 @@ export default function Navbar() {
               </Link>
               <Link href="/sellers" className="block py-3.5 px-4 rounded-xl text-gray-700 font-medium bg-gray-50 hover:bg-blue-50 active:bg-blue-200 active:scale-95 transition-all" onClick={() => setIsMenuOpen(false)}>
                 💼 Sellers
+              </Link>
+              <Link href="/about" className="block py-3.5 px-4 rounded-xl text-gray-700 font-medium bg-gray-50 hover:bg-blue-50 active:bg-blue-200 active:scale-95 transition-all" onClick={() => setIsMenuOpen(false)}>
+                About FlyWears
               </Link>
               
               {isSignedIn ? (

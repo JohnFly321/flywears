@@ -30,6 +30,7 @@ export default function Footer() {
               <li><Link href="/shop" className={linkClassName}>All products</Link></li>
               <li><Link href="/collections" className={linkClassName}>Collections</Link></li>
               <li><Link href="/" className={linkClassName}>Categories</Link></li>
+              <li><Link href="/about" className={linkClassName}>About FlyWears</Link></li>
             </ul>
           </nav>
 
